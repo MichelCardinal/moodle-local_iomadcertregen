@@ -2,6 +2,8 @@
 
 Independent Moodle local plugin by Michel Cardinal, component `local_iomadcertregen`. Requires IOMAD and its IOMAD Certificate activity. This is **1.0.0-rc4**, a release candidate for evaluation, not a stable or Moodle/IOMAD-certified release. The Marketplace code review passed on 2 December 2026 (MMR-501); the reviewer did not functionally test the plugin on an IOMAD site. See [TESTING.md](TESTING.md) for the distinction between completed checks and outstanding qualification.
 
+Available free on [Moodle Marketplace](https://marketplace.moodle.com/plugins/local_iomadcertregen), published on 2 December 2026. The published installation remains RC4; subsequent review notes are documentation-only and do not rewrite its tag or ZIP.
+
 ## Before using this on your site
 
 **Test on a copy of your own IOMAD site first, with a complete site backup, before using the plugin in production.** Publication replaces certificates that were already issued. Site administrators are responsible for validating their installed IOMAD version, custom certificate templates, permissions and the resulting PDFs. The Marketplace review covered the code only; it is not a functional validation of your installation. Our laboratory and automated test results do not replace this site-specific acceptance test.

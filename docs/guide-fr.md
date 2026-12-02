@@ -1,6 +1,8 @@
 # Utiliser IOMAD Certificate Regenerator
 
-La RC4 permet de corriger un certificat déjà émis après avoir changé le modèle ou les paramètres de l’activité IOMAD Certificate. Elle fournit aussi un inventaire des réglages des certificats dans les cours. C’est un plugin administratif indépendant, réservé aux installations IOMAD qui possèdent ses composants obligatoires. La publication au Marketplace reste soumise à l’évaluation de Moodle.
+La RC4 permet de corriger un certificat déjà émis après avoir changé le modèle ou les paramètres de l’activité IOMAD Certificate. Elle fournit aussi un inventaire des réglages des certificats dans les cours. C’est un plugin administratif indépendant, réservé aux installations IOMAD qui possèdent ses composants obligatoires. La fiche est [publiée gratuitement au Marketplace Moodle](https://marketplace.moodle.com/plugins/local_iomadcertregen) depuis le 2 décembre 2026, après réussite de la revue du code (MMR-501). La RC4 reste une version candidate.
+
+**Avant toute utilisation en production, tester sur une copie de votre propre site IOMAD avec une sauvegarde complète.** La publication d’une correction remplace des certificats déjà émis. Vérifier les modèles personnalisés, les permissions et les PDF obtenus sur votre installation. L’évaluateur Moodle a examiné le code seulement et n’a pas effectué de test fonctionnel sur un site IOMAD.
 
 ## Corriger un mauvais modèle ou une date oubliée
 
