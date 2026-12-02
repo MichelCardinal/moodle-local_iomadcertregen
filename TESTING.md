@@ -1,3 +1,5 @@
+> Publication update — 2 December 2026: the [Marketplace listing](https://marketplace.moodle.com/plugins/local_iomadcertregen) is now public after code review MMR-501 passed. The reviewer did not functionally test on IOMAD. Test on a copy of your own site with a complete backup before production use. RC4 remains a candidate; the test evidence and limitations below are unchanged. Historical review-status statements below describe their dated candidates, not the current listing.
+
 # Validation and reproducibility
 
 ## RC4 candidate qualification
