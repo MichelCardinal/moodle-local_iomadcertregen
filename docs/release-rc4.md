@@ -20,6 +20,6 @@ The recommended verified modern baseline is PHP8.3.37 with the exact pinned dist
 
 ## Marketplace review
 
-The plugin remains under review. The configuration API issue raised by Moodle is fixed and tested. Eligibility of mandatory `local_iomad` and `mod_iomadcertificate` dependencies remains an open reviewer decision. They are supplied by the official IOMAD distribution; plain Moodle without them is unsupported. No Marketplace approval or publication date is promised.
+The Marketplace code review passed on 2 December 2026 (MMR-501). The reviewer confirmed the configuration API correction and accepted the declared mandatory `local_iomad` and `mod_iomadcertificate` dependencies supplied by the official IOMAD distribution. Plain Moodle without them remains unsupported. The reviewer inspected code only and did not functionally test the plugin on an IOMAD site. Before production use, administrators must test on a copy of their own site with a complete backup, because publication replaces already-issued certificates. This does not promote RC4 to a stable release or certify any installation. Marketplace listing publication is a separate step.
 
 See README.md for installation and permissions, TESTING.md for exact evidence, docs/guide-fr.md for the French operator guide, and SECURITY.md for private vulnerability reporting.
